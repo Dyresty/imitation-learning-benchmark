@@ -1,0 +1,22 @@
+.hero.one{display:block;padding:70px 0 40px}.hero.one h1{max-width:860px}.hero.one .sub{max-width:760px}
+.note{color:var(--mut);font-size:15px;max-width:740px;margin-top:26px;border-left:3px solid var(--acc);padding-left:14px}
+.lede{color:#3d3b35;max-width:760px;margin:-10px 0 24px}
+.steps,.ctrl{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.steps button,.ctrl button{background:transparent;color:var(--ink);border:1px solid var(--ink);padding:8px 14px;font:13px ui-monospace,Menlo,Consolas,monospace;cursor:pointer;transition:.15s}
+.steps button:hover,.ctrl button:hover{background:#ece7da}.steps button.on,.ctrl button.on{background:var(--ink);color:var(--bg)}
+.stepbox,.bars,.s{background:var(--paper);border:1px solid var(--line);padding:24px}
+.stepbox{min-height:140px}.stepbox h3{margin:0 0 8px;font-size:24px}.stepbox p{margin:6px 0;color:#3d3b35}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:170px 1fr 60px;gap:14px;align-items:center;font:14px ui-monospace,Menlo,monospace}
+.bar .tr{height:16px;background:#ece7da}.bar .fl{height:100%;background:var(--ink);width:0;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.bar.best .fl{background:var(--acc)}.bar b{text-align:right}
+.read{color:#3d3b35;margin:16px 0 0;font-size:16px}
+.gen{margin-top:32px}.gen h3{font-size:19px;margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border:1px solid var(--line);background:var(--paper)}
+.stat{padding:14px 18px;border-right:1px solid var(--line)}.stat b{display:block;font-size:30px;color:var(--acc)}.stat span{font:12px ui-monospace,Menlo,monospace;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}.s h4{margin:0 0 8px;font-size:19px}.s p{margin:0;color:#3d3b35;font-size:16px}
+.qlist{display:grid;gap:0;border-top:1px solid var(--line)}.q{display:grid;grid-template-columns:110px 1fr 130px;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding:10px 4px;font-size:16px}
+.q i{font:normal 11px ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}.q span{color:var(--mut);font:12px ui-monospace,monospace;text-align:right}
+pre{background:var(--ink);color:#f5f2ea;padding:20px;overflow:auto;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
+section.rd{padding:40px 0}
+@media(max-width:700px){.bar{grid-template-columns:110px 1fr 50px}.q{grid-template-columns:1fr}.q span{text-align:left}}
