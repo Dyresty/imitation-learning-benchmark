@@ -42,3 +42,5 @@ figure{margin:0;background:var(--paper);border:1px solid var(--line);padding:10p
 .contact .big{font-size:26px;line-height:1.35;max-width:780px;margin:0 0 26px}
 footer{display:flex;justify-content:space-between;padding:26px 6vw;border-top:1px solid var(--ink);font:13px ui-monospace,Menlo,monospace;color:var(--mut)}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:44px}.me{max-width:260px;order:-1}.two{grid-template-columns:1fr}.figs{position:static}.proj{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:6px}.skills th{width:120px}.vids{grid-template-columns:1fr}}
+
+#work,#ai,#robotics,#experience,#skills,#education,#contact{scroll-margin-top:76px}
